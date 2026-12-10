@@ -1,0 +1,8 @@
+[
+  {"id": 1, "name": "  alice ", "age": 25, "city": "Delhi", "purchases": [120.0, 80.0]},
+  {"id": 2, "name": "bob", "age": 17, "city": "Kyiv", "purchases": [500.0]},
+  {"id": 3, "name": "CAROL", "age": 31, "city": "Lviv", "purchases": [100.0, 100.0, 20.0]},
+  {"id": 4, "name": "dmytro", "age": 42, "city": "Delhi", "purchases": [50.0, 25.5]},
+  {"id": 5, "name": "eva", "age": 19, "city": "Kyiv", "purchases": []},
+  {"id": 6, "name": "fedir", "age": 28, "city": "Lviv", "purchases": [220.0]}
+]
